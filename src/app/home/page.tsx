@@ -8,6 +8,7 @@ import { Book, LogIn, LogOut, Search } from "lucide-react";
 import Leaderboard from "../quiz/leaderboard/page";
 import PostList from "../search/page";
 import { useAuth } from "@/context/AuthContext";
+import FallbackImage from "@/components/FallbackImage";
 
 export default function Home() {
   const [data, setData] = useState<Data[] | []>([]);
@@ -238,11 +239,8 @@ export default function Home() {
                   >
                     <small>Last Edit: {entry.Edit}</small>
                     <div className="position-relative mt-2">
-                      <img
-                        src={
-                          entry.Image ||
-                          "https://cbx-prod.b-cdn.net/COLOURBOX60634282.jpg?width=800&height=800&quality=70"
-                        }
+                      <FallbackImage
+                        src={entry.Image}
                         alt={
                           typeof entry.Title === "string"
                             ? entry.Title
