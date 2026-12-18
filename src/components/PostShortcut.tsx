@@ -1,4 +1,4 @@
-
+"use client";
 import FallbackImage from "@/components/FallbackImage";
 
 export default function PostShortcut({ post }: any) {
