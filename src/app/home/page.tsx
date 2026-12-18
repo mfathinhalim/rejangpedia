@@ -8,7 +8,7 @@ import { Book, LogIn, LogOut, Search } from "lucide-react";
 import Leaderboard from "../quiz/leaderboard/page";
 import PostList from "../search/page";
 import { useAuth } from "@/context/AuthContext";
-import FallbackImage from "@/components/FallbackImage";
+import FallbackImage from "@/components/FallBackImage";
 
 export default function Home() {
   const [data, setData] = useState<Data[] | []>([]);
